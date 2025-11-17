@@ -102,7 +102,7 @@
 /*------CARD SWITCHER------*/
 
 .card_switcher {
-    background-color: black;
+    background-color: rgb(33, 6, 131);
     padding: 100px 0;
 }
 
@@ -141,7 +141,7 @@
 
 .converter {
     padding: 100px 0;
-    background-color: black;
+    background-color: rgb(33, 6, 131);
 }
 
 .inner_converter {
@@ -162,7 +162,7 @@
 
 .weather {
     padding: 100px 0;
-    background-color: black;
+    background-color: rgb(33, 6, 131);
 }
 
 .inner_weather > div {
